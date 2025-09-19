@@ -1,0 +1,27 @@
+html{
+    background-color: beige;
+}
+
+h1{
+    text-align: center;
+}
+#form-section{
+    padding: 1rem;
+
+    border-style: double;
+
+    align-items: center;
+    background-color:lightblue;
+    
+}
+#form-container{
+    
+    text-align: center;
+}
+.ok{
+    color: green;
+}
+
+.not_ok{
+    color: red;
+}
